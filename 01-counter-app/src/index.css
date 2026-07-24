@@ -1,0 +1,59 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", sans-serif;
+}
+
+body {
+  background: #141414;
+}
+
+.container {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.counter-card {
+  width: 400px;
+  padding: 60px;
+  border-radius: 20px;
+  text-align: center;
+  background: #1f1f1f;
+}
+
+.counter-card h2 {
+  color: #ffffff;
+  font-size: 28px;
+  margin-bottom: 35px;
+}
+
+.count {
+  font-size: 85px;
+  font-weight: 700;
+  color: #e5e7eb;
+  margin-bottom: 45px;
+}
+
+.btn {
+  width: 100%;
+  padding: 14px;
+  border: none;
+  border-radius: 12px;
+  background: #3b82f6;
+  color: white;
+  font-size: 18px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.btn:hover {
+  background: #2563eb;
+}
+
+.btn:active {
+  transform: scale(0.95);
+}
